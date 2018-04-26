@@ -35,6 +35,6 @@ Lajittelualgoritmien toteutus: Jussi Surma-Aho
 Graafin toteutus: Jussi Surma-Aho
 Loppuraportti: Jussi Surma-Aho
 
-työtä tehään iham miten huvittaa
+työtä tehää iham mite huvittaa
 
 ## Yhteenveto
