@@ -39,4 +39,4 @@ työtä tehää iham mite huvittaa
 
 ## Mock-up
 
-![Mock-up](https://github.com/Sahoju/algoritmiui/blob/master/algoritmiui.jpg?raw=true)
+![Mock-up](/algoritmiui.jpg)
