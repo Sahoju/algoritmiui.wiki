@@ -37,4 +37,6 @@ Loppuraportti: Jussi Surma-Aho
 
 työtä tehää iham mite huvittaa
 
-## Yhteenveto
+## Mock-up
+
+![Mock-up](/algoritmiui.jpg)
